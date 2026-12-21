@@ -1,0 +1,26 @@
+{
+  "name": "tetrix-next",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Tetrix — Production-Hardened Full-Stack Next.js Cinema & Seat Booking Platform",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:init": "psql \"$DATABASE_URL\" -f db/schema.sql"
+  },
+  "dependencies": {
+    "ioredis": "^5.4.1",
+    "lucide-react": "^0.469.0",
+    "mongodb": "^7.10.1",
+    "next": "15.5.31",
+    "pg": "^8.13.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.0",
+    "tailwindcss": "^4.0.0"
+  }
+}
